@@ -109,12 +109,16 @@ tags: [AI, 芯片, 网络]
 ```
 _brief/
 ├── AGENTS.md      ← 本文件（CLAUDE.md 是指向它的软链接）
-├── MEMORY.md      ← journal-watch 的状态，gitignored
+├── MEMORY.md      ← 只记录两个期刊的最近刊号，gitignored
 └── zh-CN/         ← 简报条目写在这里
     └── YYYY-MM-DD.md
 ```
 
 `AGENTS.md`、`CLAUDE.md`、`MEMORY.md` 都已在 `_config.yml` 的 `exclude` 中列出，不会被发布。
+
+> **`MEMORY.md` 只记录两个期刊的最近刊号，每行一个。**
+> 它的唯一用途是让 journal-watch 判断某个刊号是否已经报道过。核对日志、踩坑记录、来源状态一律不要写进这个文件——这些属于本文件或当期简报。
+> {: .prompt-warning }
 
 **`zh-CN/` 里的所有 `.md` 文件都会成为线上页面**——草稿、临时文件请勿留在这里。
 
